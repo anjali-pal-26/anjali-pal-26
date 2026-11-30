@@ -2,15 +2,15 @@
 
 <!-- Animated Waving Obsidian-Emerald Header -->
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,55:064e3b,100:10b981&height=210&section=header&text=Anjali%20Lalji%20Pal&fontSize=46&fontColor=f4f4f6&fontAlignY=38&desc=Aspiring%20SOC%20Analyst%20%7C%20Defensive%20Security%20%26%20Threat%20Detection&descAlignY=60&descSize=17&descColor=34d399&animation=twinkling"
-  alt="Anjali Lalji Pal — Aspiring SOC Analyst & Defensive Security"
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,55:064e3b,100:10b981&height=210&section=header&text=Anjali%20Lalji%20Pal&fontSize=46&fontColor=f4f4f6&fontAlignY=38&desc=SOC%20Analyst%20%7C%20Defensive%20Security%20%26%20Threat%20Detection&descAlignY=60&descSize=17&descColor=34d399&animation=twinkling"
+  alt="Anjali Lalji Pal — SOC Analyst & Defensive Security"
   width="100%"
 />
 
 <!-- Multi-Line Animated Typing Terminal -->
 <a href="https://github.com/anjali-pal-26">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=34D399&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=70&lines=%F0%9F%9B%A1%EF%B8%8F+SOC+Analyst+in+Training+%E2%80%A2+Splunk+%7C+Wireshark+%7C+Linux;%F0%9F%94%8D+Creator+of+PhishLab+%E2%80%A2+Real-Time+Email+Threat+Detection"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=34D399&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=70&lines=%F0%9F%9B%A1%EF%B8%8F+SOC+Analyst+%E2%80%A2+Splunk+%7C+Wireshark+%7C+Linux;%F0%9F%94%8D+Creator+of+PhishLab+%E2%80%A2+Real-Time+Email+Threat+Detection"
     alt="Animated SOC Analyst Intro"
   />
 </a>
@@ -18,7 +18,7 @@
 <br />
 
 <!-- Live Status & Contact Badges -->
-[![SOC Internships](https://img.shields.io/badge/SOC_Internships-Open_to_Work-10B981?style=for-the-badge&logo=shield&logoColor=white)](#-lets-connect)
+[![SOC Analyst](https://img.shields.io/badge/SOC_Analyst-Open_to_Work-10B981?style=for-the-badge&logo=shield&logoColor=white)](#-lets-connect)
 [![SC-200](https://img.shields.io/badge/Microsoft_SC--200-In_Process-F59E0B?style=for-the-badge&logo=microsoft&logoColor=white)](#-interactive-profile-explorer)
 [![Deloitte Cyber Sim](https://img.shields.io/badge/Deloitte_Cyber_Sim-2026-09090B?style=for-the-badge&logo=deloitte&logoColor=34D399)](#-interactive-profile-explorer)
 [![Email](https://img.shields.io/badge/Email-anjaliipal26%40gmail.com-111115?style=for-the-badge&logo=gmail&logoColor=34D399)](mailto:anjaliipal26@gmail.com)
@@ -29,17 +29,17 @@
 
 ## `$ whoami --role defensive-security`
 
-Hi, I'm **Anjali Lalji Pal** — an **MCA student** and **aspiring SOC Analyst** focused on **defensive cybersecurity, log analysis, and threat detection**.
+Hi, I'm **Anjali Lalji Pal** — a **SOC Analyst** focused on **defensive cybersecurity, log analysis, incident triage, and threat detection**.
 
 I combine three foundations that matter in modern Security Operations:
 - **Core Systems & Networking:** Grounded in a **B.Sc. in Computer Science (8.62 CGPA)** and ongoing **Master of Computer Applications (MCA)**.
-- **Automation-First Triage:** Hands-on experience designing rule-based software workflows with **UiPath Studio** and scripting detection pipelines in **Python**.
-- **Defensive Tooling:** Actively building practical blue-team readiness with **Splunk**, **Wireshark**, **Linux**, and **vulnerability scanning**.
+- **Automation-First Triage:** Hands-on experience designing rule-based automation workflows with **UiPath Studio** and scripting detection pipelines in **Python**.
+- **Defensive Security Operations:** Blue-team monitoring, log correlation, packet analysis, and vulnerability scanning using **Splunk**, **Wireshark**, and **Linux**.
 
 ```yaml
 sys://analyst/anjali_pal.yml
 ──────────────────────────────────────────────────────────
-role_target     : "Entry-Level SOC Analyst / Defensive Security Intern"
+role            : "SOC Analyst | Threat Detection & Incident Triage"
 siem_and_pcap   : ["Splunk", "Wireshark", "Linux", "Log Analysis"]
 security_focus  : ["Threat Detection", "Vulnerability Scanning", "Phishing Triage"]
 featured_build  : "PhishLab (Python • Flask • IMAP • SQLite)"
@@ -64,8 +64,8 @@ location        : "Virar / Mumbai, India"
   └─────────────────────┘     └─────────────────────┘     └─────────────────────┘     └─────────────────────┘
 ```
 
-- **Log & Alert Analysis:** Practicing structured triage using SIEM concepts and Linux diagnostics to separate benign noise from actionable security events.
-- **Packet & Email Inspection:** Examining suspicious network behavior in Wireshark and email phishing signals via automated IMAP scanning.
+- **Log & Alert Analysis:** Conducting structured alert triage with SIEM workflows and Linux diagnostics to separate benign noise from actionable security events.
+- **Packet & Email Inspection:** Investigating suspicious network traffic in Wireshark and analyzing email phishing indicators via automated IMAP scanning.
 
 </details>
 
@@ -123,7 +123,7 @@ location        : "Virar / Mumbai, India"
 
 <div align="center">
 
-![SIEM Concepts](https://img.shields.io/badge/SIEM_Concepts-09090B?style=flat-square&logo=splunk&logoColor=34D399)
+![Splunk SIEM](https://img.shields.io/badge/Splunk_SIEM-09090B?style=flat-square&logo=splunk&logoColor=34D399)
 ![Log Analysis](https://img.shields.io/badge/Log_Analysis-09090B?style=flat-square&logo=elasticstack&logoColor=34D399)
 ![Threat Detection](https://img.shields.io/badge/Threat_Detection-09090B?style=flat-square&logo=virustotal&logoColor=34D399)
 ![Network Security](https://img.shields.io/badge/Network_Security-09090B?style=flat-square&logo=wireshark&logoColor=34D399)
@@ -174,7 +174,7 @@ location        : "Virar / Mumbai, India"
 
 <div align="center">
 
-Actively seeking **Entry-Level SOC Analyst** & **Cybersecurity Internships**  
+Open to **SOC Analyst** & **Defensive Security** roles  
 **Email:** [anjaliipal26@gmail.com](mailto:anjaliipal26@gmail.com) · **Phone:** `+91 7448034783` · **GitHub:** [@anjali-pal-26](https://github.com/anjali-pal-26)
 
 <br />
