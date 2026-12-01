@@ -1,141 +1,151 @@
 <div align="center">
 
-<!-- Animated Waving Obsidian-Emerald Header -->
+<!-- Cyber-Ops Midnight & Cyan Header -->
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,55:064e3b,100:10b981&height=210&section=header&text=Anjali%20Lalji%20Pal&fontSize=46&fontColor=f4f4f6&fontAlignY=38&desc=SOC%20Analyst%20%7C%20Defensive%20Security%20%26%20Threat%20Detection&descAlignY=60&descSize=17&descColor=34d399&animation=twinkling"
-  alt="Anjali Lalji Pal — SOC Analyst & Defensive Security"
+  src="https://capsule-render.vercel.app/api?type=slice&color=0:070b14,50:0c192c,100:0891b2&height=210&section=header&text=Anjali%20Lalji%20Pal&fontSize=44&fontColor=f8fafc&fontAlignY=38&desc=SOC%20Analyst%20%7C%20Threat%20Detection%20%26%20Incident%20Triage&descAlignY=58&descSize=16&descColor=22d3ee&animation=fadeIn"
+  alt="Anjali Lalji Pal — SOC Analyst & Threat Detection"
   width="100%"
 />
 
-<!-- Multi-Line Animated Typing Terminal -->
+<!-- SOC Console Typing Telemetry -->
 <a href="https://github.com/anjali-pal-26">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=34D399&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=70&lines=%F0%9F%9B%A1%EF%B8%8F+SOC+Analyst+%E2%80%A2+Splunk+%7C+Wireshark+%7C+Linux;%F0%9F%94%8D+Creator+of+PhishLab+%E2%80%A2+Real-Time+Email+Threat+Detection"
-    alt="Animated SOC Analyst Intro"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2500&pause=900&color=22D3EE&center=true&vCenter=true&multiline=true&repeat=true&width=780&height=64&lines=%5BSOC-CONSOLE%5D+Anjali+Pal+%E2%80%A2+Splunk+%7C+Wireshark+%7C+Linux+%7C+Triage;%5BACTIVE-BUILD%5D+PhishLab+%E2%80%A2+Real-Time+IMAP+Phishing+Telemetry"
+    alt="SOC Console Status"
   />
 </a>
 
 <br />
 
-<!-- Live Status & Contact Badges -->
-[![SOC Analyst](https://img.shields.io/badge/SOC_Analyst-Open_to_Work-10B981?style=for-the-badge&logo=shield&logoColor=white)](#-lets-connect)
-[![SC-200](https://img.shields.io/badge/Microsoft_SC--200-In_Process-F59E0B?style=for-the-badge&logo=microsoft&logoColor=white)](#-interactive-profile-explorer)
-[![Deloitte Cyber Sim](https://img.shields.io/badge/Deloitte_Cyber_Sim-2026-09090B?style=for-the-badge&logo=deloitte&logoColor=34D399)](#-interactive-profile-explorer)
-[![Email](https://img.shields.io/badge/Email-anjaliipal26%40gmail.com-111115?style=for-the-badge&logo=gmail&logoColor=34D399)](mailto:anjaliipal26@gmail.com)
+<!-- Tactical Status Bar -->
+[![Role](https://img.shields.io/badge/ROLE-SOC_Analyst-0891B2?style=for-the-badge&logo=shield&logoColor=white)](#lets-connect)
+[![Status](https://img.shields.io/badge/STATUS-Open_to_Work-10B981?style=for-the-badge&logo=statuspage&logoColor=white)](#lets-connect)
+[![SC-200](https://img.shields.io/badge/CERT_TRACK-Microsoft_SC--200-F59E0B?style=for-the-badge&logo=microsoft&logoColor=white)](#credentials)
+[![Deloitte](https://img.shields.io/badge/SIMULATION-Deloitte_Cyber_2026-0F172A?style=for-the-badge&logo=deloitte&logoColor=22D3EE)](#credentials)
+[![Email](https://img.shields.io/badge/EMAIL-anjaliipal26%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=22D3EE)](mailto:anjaliipal26@gmail.com)
 
 </div>
 
 ---
 
-## `$ whoami --role defensive-security`
+## `01 // ANALYST DOSSIER`
 
-Hi, I'm **Anjali Lalji Pal** — a **SOC Analyst** focused on **defensive cybersecurity, log analysis, incident triage, and threat detection**.
+<table>
+<tr>
+<td width="54%" valign="top">
 
-I combine three foundations that matter in modern Security Operations:
-- **Core Systems & Networking:** Grounded in a **B.Sc. in Computer Science (8.62 CGPA)** and ongoing **Master of Computer Applications (MCA)**.
-- **Automation-First Triage:** Hands-on experience designing rule-based automation workflows with **UiPath Studio** and scripting detection pipelines in **Python**.
-- **Defensive Security Operations:** Blue-team monitoring, log correlation, packet analysis, and vulnerability scanning using **Splunk**, **Wireshark**, and **Linux**.
+### Defensive Security & Operations
 
-```yaml
-sys://analyst/anjali_pal.yml
-──────────────────────────────────────────────────────────
-role            : "SOC Analyst | Threat Detection & Incident Triage"
-siem_and_pcap   : ["Splunk", "Wireshark", "Linux", "Log Analysis"]
-security_focus  : ["Threat Detection", "Vulnerability Scanning", "Phishing Triage"]
-featured_build  : "PhishLab (Python • Flask • IMAP • SQLite)"
-cert_track      : "Microsoft Certified: Security Operations Analyst Associate (In Process)"
-location        : "Virar / Mumbai, India"
+I am **Anjali Lalji Pal**, a **SOC Analyst** specializing in **alert triage, log correlation, network packet inspection, and threat detection automation**.
+
+- **SIEM & Log Triage:** Investigating security events across **Splunk** and **Linux** logs to filter false positives and surface actionable threats.
+- **Network & Phishing Analysis:** Inspecting suspicious traffic in **Wireshark** and automating email threat scoring with **Python** and **IMAP**.
+- **Workflow Automation:** Building rule-based operational workflows with **UiPath Studio** and custom detection tooling.
+
+</td>
+<td width="46%" valign="top">
+
+```toml
+# soc://dossier/anjali-pal-26.toml
+
+[identity]
+name     = "Anjali Lalji Pal"
+role     = "SOC Analyst"
+location = "Virar / Mumbai, India"
+
+[operations]
+tooling  = ["Splunk", "Wireshark", "Linux"]
+focus    = ["Log Analysis", "Phishing Triage", "Vuln Scanning"]
+flagship = "PhishLab (Python • Flask • SQLite)"
+
+[certification]
+active   = "Microsoft SC-200 (In Process)"
 ```
+
+</td>
+</tr>
+</table>
 
 ---
 
-## Interactive Profile Explorer
-
-> Click any section below to expand details directly on GitHub.
-
-<details open>
-<summary><strong>⚡ [EXPANDED] Tier-1 SOC Investigation &amp; Triage Approach</strong></summary>
-<br />
+## `02 // INCIDENT TRIAGE WORKFLOW`
 
 ```text
-  ┌─────────────────────┐     ┌─────────────────────┐     ┌─────────────────────┐     ┌─────────────────────┐
-  │ 01. INGEST & WATCH  │ ──▶ │ 02. INSPECT TRAFFIC │ ──▶ │ 03. SCORE & VERIFY  │ ──▶ │ 04. AUTOMATE TRIAGE │
-  │ Splunk / Linux Logs │     │ Wireshark & Headers │     │ Risk Score & IOCs   │     │ Python / Flask / RPA│
-  └─────────────────────┘     └─────────────────────┘     └─────────────────────┘     └─────────────────────┘
+  ╭──────────────────────╮     ╭──────────────────────╮     ╭──────────────────────╮     ╭──────────────────────╮
+  │  01 · LOG INGEST     │ ──▶ │  02 · DEEP INSPECT   │ ──▶ │  03 · SCORE & VERIFY │ ──▶ │  04 · AUTOMATE       │
+  │  Splunk & Linux Logs │     │  Wireshark & Headers │     │  IOCs & Risk Scoring │     │  Python / UiPath RPA │
+  ╰──────────────────────╯     ╰──────────────────────╯     ╰──────────────────────╯     ╰──────────────────────╯
 ```
 
-- **Log & Alert Analysis:** Conducting structured alert triage with SIEM workflows and Linux diagnostics to separate benign noise from actionable security events.
-- **Packet & Email Inspection:** Investigating suspicious network traffic in Wireshark and analyzing email phishing indicators via automated IMAP scanning.
+> [!NOTE]
+> **Flagship Security Build — PhishLab (Real-Time Email Phishing Detector)**  
+> Eliminates manual email triage latency via a continuous pipeline: `IMAP Inbox Monitor` → `Python Analyzer & Risk Scorer` → `SQLite Telemetry Store` → `Live Flask + JS Alert Dashboard`.
 
-</details>
+---
 
-<details>
-<summary><strong>🛡️ Featured Defensive Project — PhishLab: Real-Time Email Phishing Detector</strong></summary>
-<br />
+## `03 // FEATURED OPERATIONS & ENGINEERING`
 
-- **Goal:** Eliminate manual delay when triaging incoming suspicious emails.
-- **Pipeline:** `IMAP Inbox Monitor` → `Python Analyzer & Risk Scorer` → `SQLite Telemetry Store` → `Live Flask Dashboard`
-- **Capabilities:**
-  - Monitors folders and IMAP inboxes continuously in real time.
-  - Persists structured scan results inside **SQLite**.
-  - Surfaces risk scores and high-risk phishing alerts on a live **Flask + JavaScript** interface.
+| Project | Classification | Capabilities & Impact | Core Stack |
+| :--- | :---: | :--- | :--- |
+| **🛡️ PhishLab** | `Defensive Security` | Continuously monitors IMAP inboxes and folders, scores phishing risk in Python, persists telemetry in SQLite, and surfaces high-risk alerts in real time. | `Python` `Flask` `IMAP` `SQLite` `JavaScript` |
+| **🏥 MedCare** | `RBAC & Full-Stack` | Enforces role-based access control across Admin, Doctor, and Patient workflows covering clinical records, scheduling, and prescriptions. | `React.js` `Node.js` `Express.js` `Firebase` `MySQL` |
+| **🚘 Speed & Plate Recognition** | `Computer Vision` | Real-time automated monitoring pipeline tracking vehicle velocity and extracting license plates via object detection and OCR. | `Python` `YOLO` `OpenCV` `EasyOCR` |
 
-</details>
+---
 
-<details>
-<summary><strong>📜 Certifications &amp; Cyber Job Simulations (5 Credentials)</strong></summary>
-<br />
+<a id="credentials"></a>
 
-| Credential / Simulation | Issuer | Status / Year |
+## `04 // CREDENTIALS & BACKGROUND`
+
+<table>
+<tr>
+<td width="52%" valign="top">
+
+### Certifications & Simulations
+
+| Credential | Issuer | Year / Status |
 | :--- | :--- | :---: |
-| **Microsoft Certified: Security Operations Analyst Associate** | Microsoft | `In Process` |
+| **Security Operations Analyst Associate (SC-200)** | Microsoft | `In Process` |
 | **Deloitte – Cyber Job Simulation** | Forage | `2026` |
 | **Internet Crime and Cyber Crime** | NPTEL | `2026` |
-| **Certification in Robot Process Automation** | UiPath (FEAT SYSTEM) | `2024` |
+| **Robot Process Automation** | UiPath (FEAT SYSTEM) | `2024` |
 | **Introduction to Prompt Engineering** | SkillUp | `2026` |
 
-</details>
+</td>
+<td width="48%" valign="top">
 
-<details>
-<summary><strong>🎓 Education &amp; Practical Experience</strong></summary>
-<br />
+### Education & Experience
 
-- **Master of Computer Applications (MCA)** — *VIVA Institute of Technology, Virar (East)* (`Sept 2025 – Current`)
-- **Robot Process Automation** — *Dahisar* (`Aug 2024 – Sep 2024`)
-  - Focused on designing, building, and maintaining software robots that automate repetitive, rule-based tasks using **UiPath Studio**.
-- **Bachelor of Science in Computer Science** — *Thakur Ramnarayan College Of Arts And Commerce* (`Aug 2022 – March 2025`) · **8.62 CGPA**
+- **Master of Computer Applications (MCA)**  
+  *VIVA Institute of Technology, Virar (East)* · `Sept 2025 – Present`
 
-</details>
+- **Robot Process Automation**  
+  *Dahisar* · `Aug 2024 – Sep 2024`  
+  Designed, built, and maintained rule-based automation robots using **UiPath Studio**.
 
----
+- **B.Sc. in Computer Science**  
+  *Thakur Ramnarayan College Of Arts And Commerce* · `2022 – 2025` · **8.62 CGPA**
 
-## Featured Projects
-
-| Project | Domain | Description | Stack |
-| :--- | :--- | :--- | :--- |
-| **PhishLab** | `Defensive Security` | Real-time IMAP & folder email phishing scanner storing telemetry in SQLite with risk scores and high-risk alerts on a live Flask dashboard. | `Python` `Flask` `IMAP` `SQLite` `JavaScript` |
-| **MedCare** | `RBAC & Full-Stack` | Role-based healthcare management platform separating Admin, Doctor, and Patient workflows for records, appointments, and prescriptions. | `React.js` `Node.js` `Express.js` `Firebase` `MySQL` |
-| **Speed & Plate Recognition** | `Computer Vision` | Automated monitoring pipeline that tracks vehicle speed and recognizes license plates using YOLO, OpenCV, and EasyOCR. | `Python` `YOLO` `OpenCV` `EasyOCR` |
+</td>
+</tr>
+</table>
 
 ---
 
-## Security & Engineering Arsenal
+## `05 // SECURITY & ENGINEERING ARSENAL`
 
 <div align="center">
 
-![Splunk SIEM](https://img.shields.io/badge/Splunk_SIEM-09090B?style=flat-square&logo=splunk&logoColor=34D399)
-![Log Analysis](https://img.shields.io/badge/Log_Analysis-09090B?style=flat-square&logo=elasticstack&logoColor=34D399)
-![Threat Detection](https://img.shields.io/badge/Threat_Detection-09090B?style=flat-square&logo=virustotal&logoColor=34D399)
-![Network Security](https://img.shields.io/badge/Network_Security-09090B?style=flat-square&logo=wireshark&logoColor=34D399)
-![Vulnerability Scanning](https://img.shields.io/badge/Vulnerability_Scanning-09090B?style=flat-square&logo=kalilinux&logoColor=34D399)
-![UiPath Studio](https://img.shields.io/badge/UiPath_Studio-09090B?style=flat-square&logo=uipath&logoColor=34D399)
+| Security & SOC | Automation & Backend | Data & Infrastructure |
+| :---: | :---: | :---: |
+| ![Splunk SIEM](https://img.shields.io/badge/Splunk_SIEM-070B14?style=flat-square&logo=splunk&logoColor=22D3EE) ![Wireshark](https://img.shields.io/badge/Wireshark-070B14?style=flat-square&logo=wireshark&logoColor=22D3EE) ![Log Analysis](https://img.shields.io/badge/Log_Analysis-070B14?style=flat-square&logo=elasticstack&logoColor=22D3EE) ![Threat Detection](https://img.shields.io/badge/Threat_Detection-070B14?style=flat-square&logo=virustotal&logoColor=22D3EE) ![Vuln Scanning](https://img.shields.io/badge/Vuln_Scanning-070B14?style=flat-square&logo=kalilinux&logoColor=22D3EE) | ![Python](https://img.shields.io/badge/Python-070B14?style=flat-square&logo=python&logoColor=22D3EE) ![Flask](https://img.shields.io/badge/Flask-070B14?style=flat-square&logo=flask&logoColor=22D3EE) ![UiPath](https://img.shields.io/badge/UiPath_Studio-070B14?style=flat-square&logo=uipath&logoColor=22D3EE) ![Node.js](https://img.shields.io/badge/Node.js-070B14?style=flat-square&logo=nodedotjs&logoColor=22D3EE) ![React](https://img.shields.io/badge/React-070B14?style=flat-square&logo=react&logoColor=22D3EE) | ![Linux](https://img.shields.io/badge/Linux-070B14?style=flat-square&logo=linux&logoColor=22D3EE) ![SQLite](https://img.shields.io/badge/SQLite-070B14?style=flat-square&logo=sqlite&logoColor=22D3EE) ![MySQL](https://img.shields.io/badge/MySQL-070B14?style=flat-square&logo=mysql&logoColor=22D3EE) ![MongoDB](https://img.shields.io/badge/MongoDB-070B14?style=flat-square&logo=mongodb&logoColor=22D3EE) ![Firebase](https://img.shields.io/badge/Firebase-070B14?style=flat-square&logo=firebase&logoColor=22D3EE) |
 
-<br /><br />
+<br />
 
 <a href="https://skillicons.dev">
   <img
     src="https://skillicons.dev/icons?i=linux,python,flask,sqlite,js,java,react,nodejs,express,mysql,mongodb,github,vscode&theme=dark"
-    alt="Tech stack icons: Linux, Python, Flask, SQLite, JavaScript, Java, React, Node.js, Express, MySQL, MongoDB, GitHub, VS Code"
+    alt="Linux, Python, Flask, SQLite, JavaScript, Java, React, Node.js, Express, MySQL, MongoDB, GitHub, VS Code"
   />
 </a>
 
@@ -143,17 +153,17 @@ location        : "Virar / Mumbai, India"
 
 ---
 
-## Live GitHub Telemetry
+## `06 // LIVE GITHUB TELEMETRY`
 
 <div align="center">
 
 <img
-  src="https://github-readme-stats.vercel.app/api?username=anjali-pal-26&show_icons=true&bg_color=09090b&border_color=1f2937&title_color=34d399&icon_color=10b981&text_color=d4d4d8"
+  src="https://github-readme-stats.vercel.app/api?username=anjali-pal-26&show_icons=true&bg_color=070b14&border_color=1e293b&title_color=22d3ee&icon_color=06b6d4&text_color=e2e8f0"
   alt="Anjali's GitHub Stats"
   height="168"
 />
 <img
-  src="https://streak-stats.demolab.com?user=anjali-pal-26&background=09090b&border=1f2937&ring=10b981&fire=34d399&currStreakLabel=34d399&sideLabels=d4d4d8&currStreakNum=f4f4f6&sideNums=f4f4f6&dates=a1a1aa"
+  src="https://streak-stats.demolab.com?user=anjali-pal-26&background=070b14&border=1e293b&ring=06b6d4&fire=22d3ee&currStreakLabel=22d3ee&sideLabels=e2e8f0&currStreakNum=f8fafc&sideNums=f8fafc&dates=94a3b8"
   alt="Anjali's GitHub Streak"
   height="168"
 />
@@ -161,7 +171,7 @@ location        : "Virar / Mumbai, India"
 <br />
 
 <img
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=anjali-pal-26&layout=compact&bg_color=09090b&border_color=1f2937&title_color=34d399&text_color=d4d4d8"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=anjali-pal-26&layout=compact&bg_color=070b14&border_color=1e293b&title_color=22d3ee&text_color=e2e8f0"
   alt="Top Languages"
   height="155"
 />
@@ -170,18 +180,23 @@ location        : "Virar / Mumbai, India"
 
 ---
 
-## 🤝 Let's Connect
+<a id="lets-connect"></a>
+
+## `07 // LET'S CONNECT`
 
 <div align="center">
 
 Open to **SOC Analyst** & **Defensive Security** roles  
-**Email:** [anjaliipal26@gmail.com](mailto:anjaliipal26@gmail.com) · **Phone:** `+91 7448034783` · **GitHub:** [@anjali-pal-26](https://github.com/anjali-pal-26)
+
+[![Email](https://img.shields.io/badge/Email-anjaliipal26%40gmail.com-0891B2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anjaliipal26@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-%40anjali--pal--26-0F172A?style=for-the-badge&logo=github&logoColor=22D3EE)](https://github.com/anjali-pal-26)
+![Phone](https://img.shields.io/badge/Phone-%2B91_7448034783-0F172A?style=for-the-badge&logo=whatsapp&logoColor=22D3EE)
 
 <br />
 
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,45:064e3b,100:09090b&height=115&section=footer&animation=twinkling"
-  alt="Footer Wave"
+  src="https://capsule-render.vercel.app/api?type=slice&color=0:0891b2,50:0c192c,100:070b14&height=110&section=footer&animation=fadeIn"
+  alt="Footer Banner"
   width="100%"
 />
 
