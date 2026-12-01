@@ -2,8 +2,8 @@
 
 <!-- Cyber-Ops Midnight & Cyan Header -->
 <img
-  src="https://capsule-render.vercel.app/api?type=slice&color=0:070b14,50:0c192c,100:0891b2&height=210&section=header&text=Anjali%20Lalji%20Pal&fontSize=44&fontColor=f8fafc&fontAlignY=38&desc=SOC%20Analyst%20%7C%20Threat%20Detection%20%26%20Incident%20Triage&descAlignY=58&descSize=16&descColor=22d3ee&animation=fadeIn"
-  alt="Anjali Lalji Pal — SOC Analyst & Threat Detection"
+  src="https://capsule-render.vercel.app/api?type=soft&color=0:070b14,50:0c192c,100:0891b2&height=180&section=header&text=Anjali%20Lalji%20Pal&fontSize=42&fontColor=f8fafc&fontAlignY=40&desc=SOC%20Analyst%20%E2%80%A2%20Threat%20Detection%20%E2%80%A2%20Incident%20Triage&descAlignY=62&descSize=16&descColor=22d3ee&animation=fadeIn"
+  alt="Anjali Lalji Pal — SOC Analyst and Threat Detection"
   width="100%"
 />
 
@@ -158,22 +158,30 @@ active   = "Microsoft SC-200 (In Process)"
 <div align="center">
 
 <img
-  src="https://github-readme-stats.vercel.app/api?username=anjali-pal-26&show_icons=true&bg_color=070b14&border_color=1e293b&title_color=22d3ee&icon_color=06b6d4&text_color=e2e8f0"
-  alt="Anjali's GitHub Stats"
-  height="168"
-/>
-<img
-  src="https://streak-stats.demolab.com?user=anjali-pal-26&background=070b14&border=1e293b&ring=06b6d4&fire=22d3ee&currStreakLabel=22d3ee&sideLabels=e2e8f0&currStreakNum=f8fafc&sideNums=f8fafc&dates=94a3b8"
-  alt="Anjali's GitHub Streak"
-  height="168"
+  src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anjali-pal-26&theme=tokyonight"
+  alt="Anjali's GitHub Profile Summary"
+  height="185"
 />
 
 <br />
 
 <img
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=anjali-pal-26&layout=compact&bg_color=070b14&border_color=1e293b&title_color=22d3ee&text_color=e2e8f0"
-  alt="Top Languages"
-  height="155"
+  src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=anjali-pal-26&theme=tokyonight"
+  alt="Anjali's GitHub Stats"
+  height="175"
+/>
+<img
+  src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=anjali-pal-26&theme=tokyonight"
+  alt="Top Languages by Repo"
+  height="175"
+/>
+
+<br />
+
+<img
+  src="https://streak-stats.demolab.com?user=anjali-pal-26&background=1a1b27&border=1e293b&ring=38bdae&fire=70a5fd&currStreakLabel=70a5fd&sideLabels=e2e8f0&currStreakNum=f8fafc&sideNums=f8fafc&dates=94a3b8"
+  alt="Anjali's GitHub Streak"
+  height="170"
 />
 
 </div>
@@ -195,7 +203,7 @@ Open to **SOC Analyst** & **Defensive Security** roles
 <br />
 
 <img
-  src="https://capsule-render.vercel.app/api?type=slice&color=0:0891b2,50:0c192c,100:070b14&height=110&section=footer&animation=fadeIn"
+  src="https://capsule-render.vercel.app/api?type=soft&color=0:0891b2,50:0c192c,100:070b14&height=90&section=footer&animation=fadeIn"
   alt="Footer Banner"
   width="100%"
 />
