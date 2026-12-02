@@ -1,13 +1,21 @@
 <div align="center">
 
-<!-- Warm Parchment Editorial Hero Banner (inspired by the reel aesthetic) -->
-<img
-  src="https://capsule-render.vercel.app/api?type=soft&color=ebe2d0&height=175&section=header&text=HI,%20I%27M%20ANJALI%20PAL&fontSize=36&fontColor=1c1917&fontAlignY=42&desc=SOC%20ANALYST%20%E2%80%A2%20THREAT%20DETECTION%20%E2%80%A2%20BLUE%20TEAM&descAlignY=65&descSize=14&descColor=57534e&animation=fadeIn"
-  alt="Hi, I'm Anjali Pal — SOC Analyst"
-  width="100%"
-/>
+<!-- Cozy Pixel-Art SOC Command Desk + Animated Telemetry Card -->
+<table>
+  <tr>
+    <td width="61%" align="center">
+      <img src="./assets/soc-desk-banner.jpg" alt="Anjali Lalji Pal — Cozy Pixel-Art SOC Analyst Command Desk" width="100%" />
+    </td>
+    <td width="39%" align="center">
+      <img src="./assets/soc-telemetry-card.svg" alt="Anjali Pal — Live SOC Telemetry Card" width="100%" />
+    </td>
+  </tr>
+</table>
 
-<br /><br />
+<h1>Hi 👋, I'm Anjali Lalji Pal</h1>
+<h3>SOC Analyst · Threat Detection · Log &amp; Packet Analysis · Security Automation</h3>
+
+<br />
 
 <!-- Centered Dark & Warm-Gold Pill CTA Row -->
 <a href="#selected-work">
@@ -16,6 +24,10 @@
 &nbsp;
 <a href="https://github.com/anjali-pal-26">
   <img src="https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=E2B76D" alt="GitHub" />
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/anjali-pal-423503260/">
+  <img src="https://img.shields.io/badge/LINKEDIN-161B22?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0UyQjc2RCI+PHBhdGggZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4=" alt="LinkedIn" />
 </a>
 &nbsp;
 <a href="mailto:anjaliipal26@gmail.com">
@@ -182,18 +194,36 @@ Rule-based software workflows built with UiPath Studio alongside structured log 
 | **AI Upskilling** | **Introduction to Prompt Engineering** · *SkillUp (2026)* |
 | **Education** | **MCA** *(VIVA Institute of Technology, 2025–Present)* · **B.Sc. CS** *(8.62 CGPA, 2022–2025)* |
 
+<br />
+
+<details>
+<summary><strong>🔍 Interactive SOC Snippet — How I Structure a Tier-1 Phishing Triage Note</strong></summary>
+<br />
+
+```yaml
+incident_id   : "TRIAGE-EMAIL-01"
+pipeline      : "PhishLab (IMAP Monitor → Python Scorer → SQLite → Flask UI)"
+indicators    : ["Sender header & reply-to mismatch", "Suspicious URL & payload check", "Risk score threshold"]
+network_check : "Inspect outbound DNS / HTTP follow-ups in Wireshark & Linux logs"
+verdict_flow  : "Correlate telemetry → Escalate high-risk alert → Automate rule triage"
+```
+
+</details>
+
 ---
 
 <div align="center">
 
-**Let's Connect** · [anjaliipal26@gmail.com](mailto:anjaliipal26@gmail.com) · `+91 7448034783` · [@anjali-pal-26](https://github.com/anjali-pal-26)
+![Status](https://img.shields.io/badge/STATUS-OPEN_TO_SOC_ROLES-10B981?style=for-the-badge)
+![Focus](https://img.shields.io/badge/FOCUS-SIEM_%E2%80%A2_PCAP_%E2%80%A2_PHISHING-D4A359?style=for-the-badge&labelColor=3F3F46)
+![Mindset](https://img.shields.io/badge/MINDSET-DETECT_%E2%80%A2_AUTOMATE_%E2%80%A2_DEFEND-14B8A6?style=for-the-badge)
 
-<br />
+<br /><br />
 
-<img
-  src="https://capsule-render.vercel.app/api?type=soft&color=ebe2d0&height=70&section=footer&animation=fadeIn"
-  alt="Footer Banner"
-  width="100%"
-/>
+🛡️ **Thanks for inspecting the dossier — let's connect and build something resilient.** ⚡
+
+[anjaliipal26@gmail.com](mailto:anjaliipal26@gmail.com) · [LinkedIn](https://www.linkedin.com/in/anjali-pal-423503260/) · [@anjali-pal-26](https://github.com/anjali-pal-26) · `+91 7448034783`
+
+<sub><code>[SESSION CLOSED] status=200 · ready_for_soc_shift=true · Virar / Mumbai, India</code></sub>
 
 </div>
