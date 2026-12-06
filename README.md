@@ -4,27 +4,45 @@
 
 <div align="center">
 
-<!-- Animated Waving Obsidian-Emerald Header -->
-<img
-  src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,55:064e3b,100:10b981&height=210&section=header&text=Anjali%20Lalji%20Pal&fontSize=46&fontColor=f4f4f6&fontAlignY=38&desc=Aspiring%20SOC%20Analyst%20%7C%20Defensive%20Security%20%26%20Threat%20Detection&descAlignY=60&descSize=17&descColor=34d399&animation=twinkling"
-  alt="Anjali Lalji Pal — Aspiring SOC Analyst & Defensive Security"
-  width="100%"
-/>
+<!-- Cozy Pixel-Art Female SOC Desk Bento Dashboard -->
+<table width="100%">
+  <tr>
+    <td width="63%" valign="top" align="center">
+      <img
+        src="./assets/soc-desk-female.jpg"
+        alt="Anjali Lalji Pal — Cozy Pixel-Art Female SOC Analyst Desk Setup"
+        width="100%"
+      />
+      <br />
+      <img
+        src="./assets/soc-contrib-bar.svg"
+        alt="SOC Telemetry &amp; Build Activity Grid"
+        width="100%"
+      />
+    </td>
+    <td width="37%" valign="top" align="center">
+      <img
+        src="./assets/soc-bento-right.svg"
+        alt="Virar / Mumbai SOC Status, Recent Activity, and Core Stack"
+        width="100%"
+      />
+    </td>
+  </tr>
+</table>
 
-<!-- Multi-Line Animated Typing Terminal -->
+<!-- Multi-Line Animated Typing Intro -->
 <a href="https://github.com/anjali-pal-26">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=34D399&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=70&lines=%F0%9F%9B%A1%EF%B8%8F+SOC+Analyst+in+Training+%E2%80%A2+Splunk+%7C+Wireshark+%7C+Linux;%F0%9F%94%8D+Creator+of+PhishLab+%E2%80%A2+Real-Time+Email+Threat+Detection"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=34D399&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=68&lines=%F0%9F%9B%A1%EF%B8%8F+Anjali+Lalji+Pal+%E2%80%A2+Aspiring+SOC+Analyst+%26+Defensive+Security;%F0%9F%94%8D+Splunk+%E2%80%A2+Wireshark+%E2%80%A2+Linux+%E2%80%A2+Python+%E2%80%A2+PhishLab+Builder"
     alt="Animated SOC Analyst Intro"
   />
 </a>
 
 <br />
 
-<!-- Live Status & Contact Badges -->
+<!-- Live Status & Quick-Connect Badges -->
 [![SOC Internships](https://img.shields.io/badge/SOC_Internships-Open_to_Work-10B981?style=for-the-badge&logo=shield&logoColor=white)](#-lets-connect)
 [![SC-200](https://img.shields.io/badge/Microsoft_SC--200-In_Process-F59E0B?style=for-the-badge&logo=microsoft&logoColor=white)](#-interactive-profile-explorer)
-[![Deloitte Cyber Sim](https://img.shields.io/badge/Deloitte_Cyber_Sim-2026-09090B?style=for-the-badge&logo=deloitte&logoColor=34D399)](#-interactive-profile-explorer)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anjali-pal-423503260/)
 [![Email](https://img.shields.io/badge/Email-anjaliipal26%40gmail.com-111115?style=for-the-badge&logo=gmail&logoColor=34D399)](mailto:anjaliipal26@gmail.com)
 
@@ -128,7 +146,6 @@ location        : "Virar / Mumbai, India"
 
 <div align="center">
 
-<!-- Security Concepts & SOC Tools -->
 ![SIEM Concepts](https://img.shields.io/badge/SIEM_Concepts-09090B?style=flat-square&logo=splunk&logoColor=34D399)
 ![Log Analysis](https://img.shields.io/badge/Log_Analysis-09090B?style=flat-square&logo=elasticstack&logoColor=34D399)
 ![Threat Detection](https://img.shields.io/badge/Threat_Detection-09090B?style=flat-square&logo=virustotal&logoColor=34D399)
@@ -138,7 +155,6 @@ location        : "Virar / Mumbai, India"
 
 <br /><br />
 
-<!-- Modern Unified Tech Icon Dock -->
 <a href="https://skillicons.dev">
   <img
     src="https://skillicons.dev/icons?i=linux,python,flask,sqlite,js,java,react,nodejs,express,mysql,mongodb,github,vscode&theme=dark"
@@ -186,7 +202,6 @@ Actively seeking **Entry-Level SOC Analyst** & **Cybersecurity Internships**
 
 <br />
 
-<!-- Animated Waving Obsidian-Emerald Footer -->
 <img
   src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,45:064e3b,100:09090b&height=115&section=footer&animation=twinkling"
   alt="Footer Wave"
