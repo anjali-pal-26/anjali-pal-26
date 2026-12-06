@@ -168,28 +168,24 @@ location        : "Virar / Mumbai, India"
 
 ## Live GitHub Telemetry
 
-<div align="center">
-
-<img
-  src="https://github-readme-stats.vercel.app/api?username=anjali-pal-26&show_icons=true&bg_color=09090b&border_color=1f2937&title_color=34d399&icon_color=10b981&text_color=d4d4d8"
-  alt="Anjali's GitHub Stats"
-  height="168"
-/>
-<img
-  src="https://streak-stats.demolab.com?user=anjali-pal-26&background=09090b&border=1f2937&ring=10b981&fire=34d399&currStreakLabel=34d399&sideLabels=d4d4d8&currStreakNum=f4f4f6&sideNums=f4f4f6&dates=a1a1aa"
-  alt="Anjali's GitHub Streak"
-  height="168"
-/>
-
-<br />
-
-<img
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=anjali-pal-26&layout=compact&bg_color=09090b&border_color=1f2937&title_color=34d399&text_color=d4d4d8"
-  alt="Top Languages"
-  height="155"
-/>
-
-</div>
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <img
+        src="https://streak-stats.demolab.com?user=anjali-pal-26&background=09090b&border=1f2937&ring=10b981&fire=34d399&currStreakLabel=34d399&sideLabels=d4d4d8&currStreakNum=f4f4f6&sideNums=f4f4f6&dates=a1a1aa"
+        alt="Anjali's GitHub Streak"
+        width="100%"
+      />
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <img
+        src="./assets/soc-stats-langs.svg"
+        alt="Core Languages &amp; Security Stack"
+        width="100%"
+      />
+    </td>
+  </tr>
+</table>
 
 ---
 
