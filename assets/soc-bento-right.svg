@@ -51,15 +51,15 @@
   <circle cx="32" cy="236" r="5.5" fill="#34d399">
     <animate attributeName="opacity" values="1;0.4;1" dur="2s" repeatCount="indefinite" />
   </circle>
-  <text x="50" y="241" fill="#e4e4e7" font-family="Inter, sans-serif" font-size="14" font-weight="500">PhishLab IMAP Scanner</text>
+  <text x="50" y="241" fill="#e4e4e7" font-family="Inter, sans-serif" font-size="14" font-weight="500">IntegrityLab FIM Tool</text>
   <text x="356" y="241" text-anchor="end" fill="#71717a" font-family="ui-monospace, monospace" font-size="12">Python</text>
 
   <!-- Row 2 -->
   <circle cx="32" cy="272" r="5.5" fill="#34d399">
     <animate attributeName="opacity" values="0.4;1;0.4" dur="2.2s" repeatCount="indefinite" />
   </circle>
-  <text x="50" y="277" fill="#e4e4e7" font-family="Inter, sans-serif" font-size="14" font-weight="500">SIEM &amp; PCAP Analysis</text>
-  <text x="356" y="277" text-anchor="end" fill="#71717a" font-family="ui-monospace, monospace" font-size="12">Splunk</text>
+  <text x="50" y="277" fill="#e4e4e7" font-family="Inter, sans-serif" font-size="14" font-weight="500">Hookwise Phishing Sim</text>
+  <text x="356" y="277" text-anchor="end" fill="#71717a" font-family="ui-monospace, monospace" font-size="12">FastAPI</text>
 
   <!-- Row 3 -->
   <circle cx="32" cy="308" r="5.5" fill="#fbbf24">
